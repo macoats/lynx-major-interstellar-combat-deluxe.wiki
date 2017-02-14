@@ -1,4 +1,4 @@
-Gameplay:
+Notes: no score, but display xp counter on the screen
 
 #Overview
 
@@ -13,3 +13,5 @@ Gameplay:
 #Modes and other features
 
 #Levels
+
+#Flowchart
