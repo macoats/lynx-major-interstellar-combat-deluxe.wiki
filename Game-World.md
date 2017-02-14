@@ -7,7 +7,7 @@ The player will fight in four different areas. The first area will be where the 
 The second location will contain the first enemy type as well as a new enemy type. This area has the same objective as the first, but now the player must switch between weapon augments to defeat the two different enemy types. The third location will add the final enemy type, and will require yet another weapon augment to defeat. The fourth and final location will take place in a larger arena in which the player will battle the constellation conqueror as well as all three enemy types.
 
 #Travel
-After clearing out the enemies in a specific location, the player will be prompted to travel to the next star in the Lynx constellation. Doing so will take them to the next area in the game.
+After clearing out the enemies in a specific location, the player will be prompted to travel to the next star in the Lynx constellation. Doing so will take them to the next area in the game. If time permits, the spaceship the player travels on will be present somewhere in the areas as well. If so, the player will interact with the ship to initiate travel.
 
 #Scale
 The scale of each location will be relatively small, but large enough for the players to have plenty of room for battle. Enemies must be spread out enough for the AI system to take advantage of situations where its more beneficial for an enemy to run away from a player and gather the attention of more enemies. As a rule of thumb, areas will be about 20 times the size of the player's viewpoint. 
