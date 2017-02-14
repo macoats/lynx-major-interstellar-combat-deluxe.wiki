@@ -8,3 +8,5 @@ The story takes place far into the future, when space travel has been commonplac
 
 #Narrative Devices
 The player will be given a short text description of the current situation upon starting the game. The description will explain that he has just landed on a star in the Lynx constellation, and that his job is to find and defeat the demi-god trying to conquer the constellation. This description will be as short as possible to limit the amount of reading required of the player.
+
+The same method might be used when the player arrives at the final location of the game, before fighting the final boss. In this situation, the text will explain that the player has fought their way to the evil demi-god conquering the constellation, and it is their mission to defeat him.
