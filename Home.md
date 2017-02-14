@@ -1,4 +1,4 @@
-Welcome to the lynx-major-interstellar-combat-delux wiki!
+Welcome to the lynx-major-interstellar-combat-deluxe wiki!
 
 Table of Contents:
 
