@@ -1,1 +1,5 @@
-This is the overview of Lynx Major: Interstellar Combat Deluxe.
+#Game Logline
+A hyper-realistic simulated space kombat experience.
+
+#Gameplay Synopsis
+Uniqueness, mechanics, setting, look and feel
