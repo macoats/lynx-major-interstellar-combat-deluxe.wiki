@@ -10,6 +10,9 @@ As the player progresses through the areas, enemies of all colors will swarm the
 
 Aside from the augment system, the gameplay will be similar to most other top-down twin-stick shooters. However, enemies will be equipped with a more modern AI system that encourages them to retreat to other enemies and attract their attention when it makes sense for them to do so.
 
+[[https://github.com/macoats/lynx-major-interstellar-combat-deluxe/blob/master/softwareprototype_screenshot.png|alt=Software Prototype Screenshot]]
+*An early software prototype, showcasing the intended aesthetic.*
+
 ###Setting
 The setting of the game takes place in the Lynx constellation. The player is a space adventurer wearing an exosuit and using a modular plasma gun to fight clones of themselves. The levels will take place on modern-looking floating platforms with space in the background.   
 
