@@ -34,3 +34,5 @@ The levels in this game will follow a linear progression and will reward the pla
 As for the levels themselves, we anticipate a total of at least for levels. Each level will have an increase in enemy counts, types, and colors. Along with this, the player will have increased augments making it possible to fight these varying enemies and have a chance of success. The last level will pit the character against the "boss" of the game which has the ability to spawn enemy minions to aid it. This fight will be quite challenging and will test the player's ability to quickly address different types of threats in order to survive. The player will presumably have a fully augmented weapon but will only have a partially augmented exosuit.
 
 #Flowchart
+Below is a flowchart of all the levels and screens that need to be created. The color of the levels 1-3 correspond to the ammo type received during that level. The blue color and cloud shape of the elements in the middle of the flowchart are meant to show that they can be accessed or seen during various levels of the game and therefore may return to various points within the game as well.
+
