@@ -1,5 +1,5 @@
 #Overview
-
+This game will employ a twin-stick shooter control scheme where the player will use an XBOX One controller in order to move their character and fire their weapon. The player will have to avoid enemies in order to avoid damage and survive. If the player sustains to much damage and dies, the game progress is lost and the player must restart the game from the beginning. 
 
 #Gameplay Description
 Being a twin-stick shooter, the gameplay is rather simple while also being hectic. The player will have to address incoming threats in all directions while also using quick reflexes to survive. Later levels in the game will also require to switch between weapon augments on the fly in order to deal damage to different colored enemies. Enemy groups will contain enemies of multiple colors, causing the player to decide which ammo type to use in order to take down the enemy that poses the biggest threat to them at any given moment. 
