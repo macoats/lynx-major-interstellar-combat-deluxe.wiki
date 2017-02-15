@@ -9,10 +9,13 @@ We need to create or acquire assets to build the following aspects of the interf
 Space environments
 
 #Characters
-Built-in models
+The current plan is to use and reuse the built-in UE4 mannequin character model as the player character and the various clones by changing the size and color of the model.
 
 #Animation
-Built-in model walking
+The current plan is to use the animation assets provided by Epic Games in their TwinStickShooterContent.zip file, which is made freely available by them in their Unreal Engine Blueprint Twin Stick Shooter video tutorial series.
+Available for download at this link: https://epic-games.box.com/shared/static/4i94y56nk7u2g6oo2i37lzc65zrjixqd.zip
 
 #Music and sound effects
-Find spacey background music (special for boss battle) and laser shooting sound effect, hitting/ricochet sound effect (open source)
+Songs 2 and 6 from this album might be a good fit for the battle environments of the game: http://opengameart.org/content/cyberpunkorchestral-music-full-album-journey
+
+We intend to source most (if not all) of our sound effects from the royalty-free GDC2015 game audio bundle, described here: http://www.sonniss.com/sound-effects/free-download-game-audio/
