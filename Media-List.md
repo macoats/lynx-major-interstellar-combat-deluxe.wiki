@@ -6,7 +6,8 @@ We need to create or acquire assets to build the following aspects of the interf
 * a method to inform the player of their currently-selected shot type and shot color (possibly via colored particle effects on the weapon itself and/or a HUD element displaying a visual or text description of shot type)
 
 #Environments
-Space environments
+Simple yet appropriately-varied space-themed environments could be constructed from the resources provided in the Starter Content of Unreal Engine 4.
+If the Starter Content is insufficient, we can look for additional freely-available environment assets.
 
 #Characters
 The current plan is to use and reuse the built-in UE4 mannequin character model as the player character and the various clones by changing the size and color of the model.
@@ -18,4 +19,4 @@ Available for download at this link: https://epic-games.box.com/shared/static/4i
 #Music and sound effects
 Songs 2 and 6 from this album might be a good fit for the battle environments of the game: http://opengameart.org/content/cyberpunkorchestral-music-full-album-journey
 
-We intend to source most (if not all) of our sound effects from the royalty-free GDC2015 game audio bundle, described here: http://www.sonniss.com/sound-effects/free-download-game-audio/
+We intend to source most (if not all) of our sound effects from the royalty-free GDC2015 game audio bundle, described here (http://www.sonniss.com/sound-effects/free-download-game-audio/) and available for download through this torrent link (http://sonniss.com/GameAudioGDC.torrent).
