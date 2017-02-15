@@ -18,6 +18,7 @@ Successful games in a similar vein include The Binding of Isaac: Rebirth, Neon C
 
 #Feature comparison
 The above-mentioned games are larger in scope than LM:ICD and feature an emphasis on randomization in the level and enemy layouts, as well as randomized upgrades and equipment pick-ups.
+
 LM:ICD will instead focus on player choice as the user builds their character's upgrade path to fit their preferred playstyle. 
 
 #Sales Expectations
