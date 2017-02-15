@@ -14,8 +14,10 @@ Since our game is a twin-stick shooter, we chose to make our controls work with 
 * L + R: Activate green ammo
 * LB: Activate scatter laser augment
 * RB: Activate rifle laser augment
-* LB + RB: Activate disc laser augment 
-* A, B, X, Y, D-PAD, Menu button, Multitask button: Nonfunctional
+* LB + RB: Activate disc laser augment
+* Menu Button: Displays Pause Menu
+* Multitask: Displays Augment Menu
+* A, B, X, Y, D-PAD, Multitask: Nonfunctional
 
 #Rules
 The rules to this game are rather simple - kill as much as possible in between the starting point and the ending boss fight zone while remaining alive. The player will gain XP from killing enemies that they can use to augment their weapon or exosuit. These augments will become increasingly required as the difficulty and enemy types ramp up. If the player sustains enough damage for their health meter to be depleted, the player will lose and be forced to start the game over from the beginning.
@@ -31,7 +33,7 @@ This game will feature only one mode which follows a linear progression as the p
 #Levels
 The levels in this game will follow a linear progression and will reward the player with enough XP to purchase the required augments to have a chance in future levels. Once a given level is completed, the later will move onto another section and will not have access to go back to previous sections. This creates the linear progression that we seek to remove confusion about where the player should go to next. 
 
-As for the levels themselves, we anticipate a total of at least for levels. Each level will have an increase in enemy counts, types, and colors. Along with this, the player will have increased augments making it possible to fight these varying enemies and have a chance of success. The last level will pit the character against the "boss" of the game which has the ability to spawn enemy minions to aid it. This fight will be quite challenging and will test the player's ability to quickly address different types of threats in order to survive. The player will presumably have a fully augmented weapon but will only have a partially augmented exosuit.
+As for the levels themselves, we anticipate a total of at least four levels. Each level will have an increase in enemy counts, types, and colors. Along with this, the player will have increased augments making it possible to fight these varying enemies and have a chance of success. The last level will pit the character against the "boss" of the game which has the ability to spawn enemy minions to aid it. This fight will be quite challenging and will test the player's ability to quickly address different types of threats in order to survive. The player will presumably have a fully augmented weapon but will only have a partially augmented exosuit.
 
 #Flowchart
 Below is a flowchart of all the levels and screens that need to be created. The color of the levels 1-3 correspond to the ammo type received during that level. The blue color and cloud shape of the elements in the middle of the flowchart are meant to show that they can be accessed or seen during various levels of the game and therefore may return to various points within the game as well.
