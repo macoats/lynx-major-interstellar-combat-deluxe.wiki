@@ -1,5 +1,6 @@
 #Table of Contents:
 
+####[[Design History|Design History]]
 ####[[Vision Statement|Vision Statement]]
 ####[[Audience & Platform|Audience and Platform]]
 ####[[Gameplay|Gameplay]]
@@ -7,4 +8,3 @@
 ####[[Story|Story]]
 ####[[Game World|Game World]]
 ####[[Media List|Media List]]
-####[[Design History|Design History]]
