@@ -1,6 +1,5 @@
 #Character Design
-Nameless space hero description
-
+In Lynx Major: Interstellar Combat Deluxe, the character design will be closely related to the game's futuristic space setting. That being said, all characters will be have models similar if not including the mannequin model that comes preloaded in UE4. The player character will have an exosuit and weapon that the player will be able to augment (upgrade) throughout the course of the game. The different augments will make up the abilities of the player character. Enemy characters will have different traits that will allow them to be differentiated from each other. More discussion about the characters can be found in the "Types" subsection of this page.
 #Types
 ##Player Character
 The character that the player controls will have an exosuit that grants the player the ability to take damage and still survive. The exosuit will also be upgrade-able which is a very important element of the game mechanics. The player will also wield a laser emitting rifle that is also fully upgrade-able. The upgrade-ability of the player's rifle will be integral to the combat systems within the game. The player will have the option to augment their weapon to gain different firing patterns along with different ammo types. Mastering these systems and learning when to use them to optimize the effectiveness of the character will be the main connection that the player feels with their character seeing that they get to choose the upgrade path. 
