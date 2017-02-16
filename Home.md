@@ -7,4 +7,4 @@
 ####[[Story|Story]]
 ####[[Game World|Game World]]
 ####[[Media List|Media List]]
-####[[Technical Spec|Technical Spec]]
+####[[Design History|Design History]]
