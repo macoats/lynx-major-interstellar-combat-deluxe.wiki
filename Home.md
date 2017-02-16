@@ -2,7 +2,7 @@
 
 ####[[Design History|Design History]]
 ####[[Vision Statement|Vision Statement]]
-####[[Audience & Platform|Audience and Platform]]
+####[[Audience, Platform, and Marketing|Audience, Platform, and Marketing]]
 ####[[Gameplay|Gameplay]]
 ####[[Game Characters|Game Characters]]
 ####[[Story|Story]]
