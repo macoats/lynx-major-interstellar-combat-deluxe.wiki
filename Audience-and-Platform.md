@@ -21,5 +21,5 @@ The above-mentioned games are larger in scope than LM:ICD and feature an emphasi
 
 LM:ICD will instead focus on player choice as the user builds their character's upgrade path to fit their preferred playstyle. 
 
-#Sales Expectations
+#Marketing and Sales Expectations
 The game is not intended to be sold.
