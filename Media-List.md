@@ -1,3 +1,6 @@
+#Naming Convention
+We will abide by the [Asset Naming Convention](https://wiki.unrealengine.com/Assets_Naming_Convention) detailed in the Unreal Engine wiki, using the "by type" prefixes and the file-appropriate suffixes.
+
 #Interface Assets
 We need to create or acquire assets to build the following aspects of the interface:
 * a menu for displaying which upgrades the player currently possesses in an intuitive way
